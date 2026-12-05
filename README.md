@@ -1,38 +1,46 @@
-<!DOCTYPE html>
-<html>
-<body>
-	<h1 align="center"><img src="res/welcome.gif", alt="Welcome to my profile"></h1><br>
-	<div align="center">
-		<a href="https://github.com/sslipp">
-			<img src="https://github-readme-stats.vercel.app/api?username=sslipp&show_icons=true&line_height=27&count_private=true&title_color=8eecf5&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21">
-			<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sslipp&hide=java,html,tex&title_color=8eecf5&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21&langs_count=3">
-		</a>
-		<br>
-		<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=8EECF5&random=false&width=285&lines=Hello%2C+my+name+is+Slipp." alt="Hello, my name is Slipp.">
-	</div>
-	<div align="center">
-		<h1>
-			Current projects
-		</h1>
-		<a href="https://github.com/sslipp/copyDiya-Android">
-		 <img align=”center” src="https://github-readme-stats.vercel.app/api/pin/?username=sslipp&repo=copyDiya-Android&title_color=8eecf5&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21", alt="copyDiya-Android">
-		</a>
-		<a href="https://github.com/sslipp/card">
-		 <img align=”center” src="https://github-readme-stats.vercel.app/api/pin/?username=sslipp&repo=card&title_color=8eecf5&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21", alt="card">
-		</a>
-		<a href="https://github.com/sslipp/copy-diya-ios">
-		 <img align=”center” src="https://github-readme-stats.vercel.app/api/pin/?username=sslipp&repo=copy-diya-ios&title_color=8eecf5&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21", alt="copy-diya-ios">
-		</a>
-		<br><br>
-	</div>
-	<div align="center">
-		<h1>
-			My knowledges
-		</h1>
-		<img src="https://skillicons.dev/icons?i=html,css,js,linux,flutter,react,git,bootstrap,visualstudio,vscode,postman&perline=11" />
-	</div>
-	<div align="center">
-		<img src = "https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
-	</div>
-</body>
-<html>
+<h1 align="center">Hi, I'm Slipp 👋</h1>
+
+<p align="center">
+  <b>Engineering-design student at KhAI · Developer who builds tools that automate real work</b><br/>
+  Kharkiv, Ukraine 🇺🇦
+</p>
+
+---
+
+### About me
+
+- 🎓 1st-year student, **National Aerospace University "Kharkiv Aviation Institute" (KhAI)**, engineering design
+- 🛠️ Design mechanical parts and assemblies in **SolidWorks**
+- 💻 Write software around the things I use myself: Telegram bots, browser extensions, dashboards, mobile apps
+- 📡 Interested in where hardware meets software: BLE devices, telemetry, automation
+- 📈 Build data tools for trading: economic-calendar digests, journaling, session indicators
+
+### Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,nestjs,python,flutter,dart,html,css,docker,git&perline=12" alt="Tech stack" />
+</p>
+
+| Area | Tools |
+|---|---|
+| Frontend | React, Vite, vanilla JS, HTML/CSS |
+| Backend & bots | Node.js, NestJS, Python, Telegram Bot API, Discord API |
+| Mobile | Flutter (Riverpod, BLE), React Native / Expo |
+| Integrations | Notion API, Firebase, Netlify Functions, REST APIs |
+| Engineering | SolidWorks (parts, assemblies, drawings) |
+
+### Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**100boxess**](https://github.com/sslipp/100boxess) | A 100-trade challenge tracker: a GitHub-style grid of 100 squares, synced two-way with a Notion database through a serverless proxy | HTML/CSS/JS, Netlify Functions, Notion API |
+| [**ChessBoardCoordinat**](https://github.com/sslipp/ChessBoardCoordinat) | A Chrome extension that draws coordinates on every square of the Chess.com board and handles flipped boards | Chrome Extensions (MV3), JS |
+
+### Commercial work (private repositories)
+
+- **Bait-boat controller app.** A Flutter app that connects to an autonomous boat over BLE and shows a live map, telemetry and a waypoint route. Feature-first architecture with Riverpod.
+- **E-commerce landing pages** for a home-textile store. React + Vite, structured data for SEO, accessibility, CMS-editable content.
+
+---
+
+<p align="center"><i>Open to internships and freelance work: bots, automation, web and Flutter apps.</i></p>
