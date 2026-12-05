@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Slipp 👋</h1>
+<h1 align="center">Hi, I'm Rodion 👋</h1>
 
 <p align="center">
   <b>Engineering-design student at KhAI · Developer who builds tools that automate real work</b><br/>
